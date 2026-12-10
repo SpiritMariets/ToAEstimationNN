@@ -1,0 +1,15 @@
+{
+  "scenario": "suburban; exact QuaDRiGa configuration not yet specified",
+  "radius_km": 3,
+  "num_base_stations": 6,
+  "base_station_layout": "regular hexagon inscribed in circle",
+  "training_channels": 75000,
+  "validation_channels": 3000,
+  "evaluation_channels": 6000,
+  "bandwidth_hz": 18000000.0,
+  "carriers": 1200,
+  "carrier_frequency_hz": null,
+  "base_station_height_m": null,
+  "receiver_height_m": null,
+  "nn_result_status": "assumed_not_measured; manually specified scenario, not training outcomes"
+}
